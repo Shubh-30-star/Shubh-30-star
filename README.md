@@ -31,6 +31,8 @@ A geospatial AI/ML project focused on satellite imagery analysis.
 - Exploring AI/ML and Deep Learning
 - Building practical software projects
 
+- [Certificate of Excellence](chakravyuh-certificate.png)
+
  📫 Connect with me
 
 - GitHub: [Shubh-30-star](https://github.com/Shubh-30-star)
